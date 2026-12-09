@@ -17,5 +17,5 @@ variable "instance_type" {
 variable "notification_email" {
   description = "Email address for CloudWatch alerts"
   type        = string
-  default     = "siddarthyk2684@gmail.com"
+  default     = "ashokjadhav6564@gmail.com"
 }
